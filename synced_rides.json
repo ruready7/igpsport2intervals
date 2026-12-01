@@ -1,7 +1,14 @@
 {
-  "last_sync_time": "2026-11-21T00:00:00Z",
-  "last_sync_timestamp": 1795219200.0,
+  "last_sync_time": "2026-12-01T00:00:00Z",
+  "last_sync_timestamp": 1796083200.0,
   "synced_activities": [
+    {
+      "rideId": 99895345,
+      "title": "야외 사이클링",
+      "startTime": "2026.12.01",
+      "distance": 0.0,
+      "syncedAt": "2026-12-01T04:36:11.374007+00:00"
+    },
     {
       "rideId": 99189053,
       "title": "야외 사이클링",
